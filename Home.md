@@ -12,23 +12,23 @@ This Open Access and Open Source storage platform to supply autecological knowle
 ## Structure
 The following structure is currently present on GitHub. This provides the knowledgerule files, scripting librries, tool adapters for use in external tools and a validation scheme for the xml files.
 
-**- KnowledgeRules/**
-**--_knowledgerules/**
----species/
-----Birds/
-----Fish/
-----Macrophytes/
-----Mammals/
-----Molluscs/
----WFD_indicators
-----ecological_status
-**--scripting/**
----validat_xmls
----view_xmls_tool
-**--tool_adapters**
----Deltares_Habitat
---tool_adapters/
-**--XMLSchema/**
+* **- KnowledgeRules/**
+* **--_knowledgerules/**
+* ---species/
+* ----Birds/
+* ----Fish/
+* ----Macrophytes/
+* ----Mammals/
+* ----Molluscs/
+* ---WFD_indicators
+* ----ecological_status
+* **--scripting/**
+* ---validat_xmls
+* ---view_xmls_tool
+* **--tool_adapters**
+* ---Deltares_Habitat
+* --tool_adapters/
+* **--XMLSchema/**
 
 
 ## File format
