@@ -14,20 +14,17 @@ The following structure is currently present on GitHub. This provides the knowle
 
 * **- KnowledgeRules/**
 * **--_knowledgerules/**
+* ---Habitats/
 * ---species/
-* ----Birds/
-* ----Fish/
-* ----Macrophytes/
-* ----Mammals/
-* ----Molluscs/
+* ---parameters/
 * ---WFD_indicators
 * ----ecological_status
 * **--scripting/**
-* ---validat_xmls
-* ---view_xmls_tool
-* **--tool_adapters**
-* ---Deltares_Habitat
-* --tool_adapters/
+* ---update_knowledgerules/
+* ---validat_xmls/
+* ---view_xmls_tool/
+* **--tool_adapters/**
+* ---Deltares_Habitat/
 * **--XMLSchema/**
 
 
